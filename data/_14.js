@@ -1,0 +1,1 @@
+var json__14 = {"type":"FeatureCollection","name":"_14","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","TYPE":"ברזייה"},"geometry":{"type":"Point","coordinates":[35.659567732006145,32.778289304427837]}}]}
